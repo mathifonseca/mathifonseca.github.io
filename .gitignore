@@ -22,3 +22,13 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# personal / job-search material (never publish)
+CLAUDE.md
+.claude/settings.local.json
+generate_resume*.py
+generate_cover_letter*.py
+resumes/
+job-search-starter/
+job-search-starter.zip
+portfolio-site-prompt.md
